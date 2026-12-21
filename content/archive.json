@@ -20,18 +20,19 @@
       ],
       "fields": [
         {
-          "label": "Clay",
-          "label_ja": "土",
+          "label": "White Stoneware",
+          "label_ja": "白色炻器",
           "value": "—"
         },
         {
           "label": "Glaze",
           "label_ja": "釉薬",
-          "value": "—"
+          "value": "120 euro",
+          "value_ja": "120 euro"
         }
       ],
-      "note": "A short note\nabout this piece.",
-      "note_ja": "この作品についての\n短い覚え書き。"
+      "note": "This piece is available on commission, for more information send me an email at hello.wuweito@gmail.com",
+      "note_ja": "こちらの作品はオーダーメイドで制作を承っております。お問い合わせは hello.wuweito@gmail.com までお願いいたします。"
     },
     {
       "number": "002",
