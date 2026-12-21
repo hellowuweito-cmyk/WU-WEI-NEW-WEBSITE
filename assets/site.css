@@ -1,6 +1,8 @@
 
   /* Layout: a folio read sideways. On wide screens the vertical scroll moves a strip of chapters to the left; on phones the chapters stack. */
+  /* The site is always shown in its light colours, even when the computer is in dark mode. */
   :root {
+    color-scheme: light;
     --paper: #efe6d9;
     --ink: #1c1814;
     --muted: #62584d;
@@ -12,7 +14,7 @@
     --body: 'EB Garamond', 'Iowan Old Style', Georgia, 'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
     --mono: 'Courier Prime', 'Courier New', 'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', ui-monospace, monospace;
   }
-  @media (prefers-color-scheme: dark) {
+  @media (prefers-color-scheme: dark) and (min-width: 99999px) {
     :root:not([data-theme="light"]) { --paper:#16120f; --ink:#ece5da; --muted:#a69a8c; --rule:#3a322b; --umber:var(--ink); --plate:#221c17; color-scheme:dark; }
   }
   :root[data-theme="dark"] { --paper:#16120f; --ink:#ece5da; --muted:#a69a8c; --rule:#3a322b; --umber:var(--ink); --plate:#221c17; color-scheme:dark; }
@@ -244,7 +246,7 @@
 
   /* Rice paper texture, same colour as --paper (light mode only) */
   body, .bio { background-image: url("../img/rice-paper.jpg"); background-size: 800px 800px; background-repeat: repeat; }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) body, :root:not([data-theme="light"]) .bio { background-image: none; } }
+  @media (prefers-color-scheme: dark) and (min-width: 99999px) { :root:not([data-theme="light"]) body, :root:not([data-theme="light"]) .bio { background-image: none; } }
   :root[data-theme="dark"] body, :root[data-theme="dark"] .bio { background-image: none; }
 
 
