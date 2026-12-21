@@ -20,9 +20,10 @@
       ],
       "fields": [
         {
-          "label": "White Stoneware",
-          "label_ja": "白色炻器",
-          "value": "—"
+          "label": "Clay",
+          "label_ja": "粘土",
+          "value": "White Stoneware",
+          "value_ja": "白色炻器"
         },
         {
           "label": "Glaze",
