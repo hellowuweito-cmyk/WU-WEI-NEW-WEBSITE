@@ -66,25 +66,32 @@
     },
     {
       "number": "003",
-      "status": "Available",
-      "title": "Piece title",
-      "title_ja": "作品名",
-      "size": "Size",
+      "status": "Sold",
+      "title": "Ash Glazed Teapot",
+      "title_ja": "灰釉急須",
+      "category": "Teapot",
+      "category_ja": "急須",
+      "size": "150 ml",
       "price": "Price",
+      "images": [
+        {
+          "image": "img/Screenshot 2026-12-21 at 22.29.50.png"
+        }
+      ],
       "fields": [
         {
           "label": "Clay",
           "label_ja": "土",
-          "value": "—"
+          "value": "Stoneware",
+          "value_ja": "炻器"
         },
         {
           "label": "Glaze",
           "label_ja": "釉薬",
-          "value": "—"
+          "value": "Ash Glaze from Palo Santo Wood",
+          "value_ja": " パロサントの木灰釉"
         }
-      ],
-      "note": "A short note\nabout this piece.",
-      "note_ja": "この作品についての\n短い覚え書き。"
+      ]
     },
     {
       "number": "004",
