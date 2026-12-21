@@ -37,25 +37,27 @@
     },
     {
       "number": "002",
-      "status": "Available",
-      "title": "Piece title",
-      "title_ja": "作品名",
-      "size": "Size",
+      "status": "Sold",
+      "title": "Shèng Shān Guàn",
+      "title_ja": "聖山",
+      "category": "Tea Jar",
+      "category_ja": "茶入",
+      "size": "H 24 cm x D 12 cm",
       "price": "Price",
       "fields": [
         {
           "label": "Clay",
           "label_ja": "土",
-          "value": "—"
+          "value": "Stoneware",
+          "value_ja": "炻器"
         },
         {
           "label": "Glaze",
           "label_ja": "釉薬",
-          "value": "—"
+          "value": "Mixed Clays and Grog",
+          "value_ja": "混合土とシャモット"
         }
-      ],
-      "note": "A short note\nabout this piece.",
-      "note_ja": "この作品についての\n短い覚え書き。"
+      ]
     },
     {
       "number": "003",
