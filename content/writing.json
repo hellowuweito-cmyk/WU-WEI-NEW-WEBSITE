@@ -1,0 +1,72 @@
+{
+  "intro": "<p>I study Tea, Zen and Daoism through their texts and their history, and I write to share that knowledge. Part of my research follows the history of teaware in China and Japan.</p><p>More than 2,300 readers follow the publication. These five articles are free to read.</p>",
+  "substack_url": "https://wuweito.substack.com",
+  "articles": [
+    {
+      "title": "Teaware was not “invented” by human beings",
+      "category": "Teaware",
+      "date": "13 February 2026",
+      "summary": "But emerged through our communication with Tea.",
+      "url": "https://wuweito.substack.com/p/teaware-was-not-invented-by-human",
+      "image": "img/art_teaware.jpg",
+      "image_position": "50% 72%",
+      "title_ja": "茶器は人間が「発明」したものではない",
+      "category_ja": "茶器",
+      "date_ja": "2026年2月13日",
+      "summary_ja": "茶との対話のなかから、生まれてきたものです。"
+    },
+    {
+      "title": "Tea and Zen, one taste",
+      "category": "Tea and Zen",
+      "date": "1 November 2026",
+      "summary": "The teaching that Tea and meditation are one practice, from the Chan monasteries to the tea masters.",
+      "url": "https://wuweito.substack.com/p/tea-and-zenone-taste",
+      "image": "img/art_tea_zen.jpg",
+      "image_position": "50% 50%",
+      "title_ja": "茶と禅、ひとつの味",
+      "category_ja": "茶と禅",
+      "date_ja": "2026年11月1日",
+      "summary_ja": "茶と瞑想はひとつの修行であるという教え。禅の僧院から、茶の師たちへ。"
+    },
+    {
+      "title": "A Reflection About Temae, Serving Tea and Shaping Teaware",
+      "category": "Temae and teaware",
+      "date": "15 November 2026",
+      "summary": "The temae teaches you the way tea does.",
+      "url": "https://wuweito.substack.com/p/a-reflection-about-temae-serving",
+      "image": "img/art_temae.jpg",
+      "image_position": "45% 60%",
+      "title_ja": "点前、茶を淹れること、茶器をかたちづくることについて",
+      "category_ja": "点前と茶器",
+      "date_ja": "2026年11月15日",
+      "summary_ja": "点前は、茶と同じように教えてくれる。"
+    },
+    {
+      "title": "Getting to Know Puerh",
+      "category": "Puerh and Yixing",
+      "date": "9 October 2026",
+      "summary": "A tea that asks for time, and a teapot that remembers.",
+      "url": "https://wuweito.substack.com/p/getting-to-know-puerh",
+      "image": "img/art_puerh.jpg",
+      "image_position": "50% 62%",
+      "title_ja": "プーアル茶を知る",
+      "category_ja": "プーアル茶と宜興",
+      "date_ja": "2026年10月9日",
+      "summary_ja": "時間を求めるお茶と、記憶する急須。"
+    },
+    {
+      "title": "Baisaō — The Man Who Made Sencha a Philosophy",
+      "category": "Baisaō, side-handle and sencha",
+      "date": "15 August 2026",
+      "summary": "The monk who sold tea on the streets of Kyoto and changed Japanese tea culture forever.",
+      "url": "https://wuweito.substack.com/p/baisao-the-man-who-made-sencha-a",
+      "image": "img/art_baisao.jpg",
+      "image_position": "50% 50%",
+      "title_ja": "売茶翁 — 煎茶を哲学にした人",
+      "category_ja": "売茶翁、横手急須と煎茶",
+      "date_ja": "2026年8月15日",
+      "summary_ja": "京都の街角で茶を売り、日本の茶の文化を永遠に変えた僧。"
+    }
+  ],
+  "intro_ja": "<p>茶、禅、道教を、その文献と歴史を通して学び、その知識を分かちあうために書いています。研究の一部は、中国と日本の茶器の歴史をたどるものです。</p><p>2,300人を超える読者がこの連載を読んでいます。次の五つの記事は無料でお読みいただけます（英語）。</p>"
+}

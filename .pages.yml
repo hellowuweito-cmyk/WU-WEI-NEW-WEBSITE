@@ -1,0 +1,599 @@
+# Pages CMS configuration for the Wu Wei Tō site.
+# Every text has an English field and a Japanese field (JA). If the JA field is empty, the site shows the English text.
+
+media:
+  input: img
+  output: img
+  # Only formats every browser shows (iPhone HEIC photos must be exported as JPEG first)
+  extensions: [jpg, jpeg, png, webp]
+content:
+- name: settings
+  label: Site settings
+  type: file
+  path: content/site.json
+  format: json
+  fields:
+  - name: show_courses
+    label: Show Courses
+    type: boolean
+    description: 'Ticked: Courses appears in the menu and its page can be visited. Not ticked: Courses is hidden from the menu and its page sends visitors to the home page. Lessons and guides stay saved and can still be edited (see the preview link in the README).'
+  - name: contact_form_key
+    label: Contact form key (Web3Forms)
+    type: string
+    description: 'The access key Web3Forms sends by e-mail (web3forms.com → enter hello.wuweito@gmail.com). With the key, messages from the Contact form arrive in that inbox. Without it, the form opens the visitor''s e-mail app with the message ready.'
+- name: about
+  label: About
+  type: file
+  path: content/about.json
+  format: json
+  fields:
+  - name: name
+    label: Name
+    type: string
+  - name: name_italic
+    label: Name (italic part)
+    type: string
+  - name: name_italic_ja
+    label: Name (italic part) (JA)
+    type: string
+    description: Japanese version. If empty, the English text is shown.
+  - name: subtitle
+    label: Subtitle
+    type: string
+    description: e.g. Chajin · Teaware shaper · Researcher
+  - name: subtitle_ja
+    label: Subtitle (JA)
+    type: string
+    description: Japanese version. If empty, the English text is shown.
+  - name: text
+    label: Text
+    type: rich-text
+  - name: text_ja
+    label: Text (JA)
+    type: rich-text
+    description: Japanese version. If empty, the English text is shown.
+  - name: portrait
+    label: Portrait
+    type: image
+  - name: portrait_ja
+    label: Portrait (JA)
+    type: image
+    description: Shown on the About page in Japanese. If empty, the portrait above is shown.
+  - name: portrait_position_ja
+    label: Portrait (JA) crop
+    type: string
+    description: 'Which part of the Japanese portrait stays visible: horizontal % then vertical %. 50% 0% = top, 50% 100% = bottom.'
+  - name: portrait_alt
+    label: Portrait description (for screen readers)
+    type: string
+  - name: portrait_alt_ja
+    label: Portrait description (for screen readers) (JA)
+    type: string
+    description: Japanese version. If empty, the English text is shown.
+- name: training
+  label: Studies and training
+  type: file
+  path: content/training.json
+  format: json
+  fields:
+  - name: points
+    label: Points
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title}'
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: title_ja
+      label: Title (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: text
+      label: Text
+      type: rich-text
+    - name: text_ja
+      label: Text (JA)
+      type: rich-text
+      description: Japanese version. If empty, the English text is shown.
+  - name: photos
+    label: Photos
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{caption}'
+    fields:
+    - name: image
+      label: Photo
+      type: image
+    - name: alt
+      label: Photo description (for screen readers)
+      type: string
+    - name: alt_ja
+      label: Photo description (for screen readers) (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: caption
+      label: Caption
+      type: string
+    - name: caption_ja
+      label: Caption (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+- name: ceremonies
+  label: Tea ceremonies
+  type: file
+  path: content/ceremonies.json
+  format: json
+  fields:
+  - name: title
+    label: Title
+    type: string
+    description: e.g. Three
+  - name: title_ja
+    label: Title (JA)
+    type: string
+    description: Japanese version. If empty, the English text is shown.
+  - name: title_italic
+    label: Title (italic part)
+    type: string
+    description: e.g. tea ceremonies
+  - name: title_italic_ja
+    label: Title (italic part) (JA)
+    type: string
+    description: Japanese version. If empty, the English text is shown.
+  - name: lead
+    label: Subtitle
+    type: text
+  - name: lead_ja
+    label: Subtitle (JA)
+    type: text
+    description: Japanese version. If empty, the English text is shown.
+  - name: items
+    label: Ceremonies
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title}'
+    fields:
+    - name: title
+      label: Name
+      type: string
+    - name: title_ja
+      label: Name (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: slug
+      label: Page address
+      type: string
+      description: 'The end of the address of this ceremony''s own page, e.g. leaves-in-a-bowl gives /tea-ceremonies/leaves-in-a-bowl/. Lowercase letters and hyphens only. Changing it changes the link.'
+    - name: details
+      label: Guests and duration
+      type: string
+      description: e.g. 5 to 10 guests · 1 hour
+    - name: details_ja
+      label: Guests and duration (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: text
+      label: Short description
+      type: text
+      description: Shown at the top of the ceremony's own page.
+    - name: text_ja
+      label: Short description (JA)
+      type: text
+      description: Japanese version. If empty, the English text is shown.
+    - name: image
+      label: Photo
+      type: image
+    - name: image_position
+      label: Photo crop
+      type: string
+      description: 'Square photo on the Tea ceremonies page. Which part of the photo stays visible: horizontal % then vertical %. 50% 50% = centre, 50% 100% = bottom.'
+    - name: page_image_position
+      label: Photo crop on the ceremony's page
+      type: string
+      description: 'Tall photo on the left of the ceremony''s own page. Which part stays visible: horizontal % then vertical %. 50% 50% = centre.'
+    - name: body
+      label: Text on the ceremony's page
+      type: rich-text
+      description: Shown on the ceremony's own page, below the short description. Use small headings (Heading 3) for each part.
+    - name: body_ja
+      label: Text on the ceremony's page (JA)
+      type: rich-text
+      description: Japanese version. If empty, the English text is shown.
+- name: archive
+  label: The Archive
+  type: file
+  path: content/archive.json
+  format: json
+  fields:
+  - name: intro
+    label: Text about The Archive
+    type: rich-text
+  - name: intro_ja
+    label: Text about The Archive (JA)
+    type: rich-text
+    description: Japanese version. If empty, the English text is shown.
+  - name: note
+    label: Handwritten note
+    type: string
+    description: Short line written by hand next to the photos on The Archive page. Leave empty to hide.
+  - name: note_ja
+    label: Handwritten note (JA)
+    type: string
+    description: Japanese version. If empty, the English text is shown.
+  - name: pieces
+    label: Pieces
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{number} {title} ({status})'
+    fields:
+    - name: number
+      label: Number
+      type: string
+      description: e.g. 021, shown as Piece 021
+    - name: status
+      label: Status
+      description: Available pieces show their price and appear under the Available filter. Reserved and Sold pieces stay in All pieces only; Sold pieces show Sold instead of the price
+      type: select
+      options:
+        values:
+        - name: Available
+          label: Available
+        - name: Reserved
+          label: Reserved
+        - name: Sold
+          label: Sold
+    - name: title
+      label: Name
+      type: string
+    - name: title_ja
+      label: Name (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: category
+      label: Category (optional)
+      type: string
+      description: e.g. Teapot, Gaiwan, Chawan, Teacup, Vessel for chaxi. When at least one piece has a category, a filter for each category appears in The Archive.
+    - name: category_ja
+      label: Category (optional) (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: size
+      label: Size
+      type: string
+      description: Shown under the photo, on the left. Capacity for teaware (e.g. 120 ml), dimensions for vessels (e.g. Ø 9 × 7 cm)
+    - name: price
+      label: Price
+      type: string
+      description: Shown under the photo, on the right (e.g. €180). If the label is Sold, the site shows Sold instead
+    - name: images
+      label: Photos
+      description: The first photo is the main one
+      type: object
+      list: true
+      fields:
+      - name: image
+        label: Photo
+        type: image
+      - name: alt
+        label: Photo description (for screen readers)
+        type: string
+      - name: alt_ja
+        label: Photo description (for screen readers) (JA)
+        type: string
+        description: Japanese version. If empty, the English text is shown.
+    - name: fields
+      label: Inventory card
+      description: Lines of the inventory card, e.g. Clay / Yixing zisha, Glaze / Ash glaze, Dimensions / Ø 9 × 7 cm, Year / 2026
+      type: object
+      list: true
+      fields:
+      - name: label
+        label: Label
+        type: string
+      - name: label_ja
+        label: Label (JA)
+        type: string
+        description: Japanese version. If empty, the English text is shown.
+      - name: value
+        label: Value
+        type: string
+      - name: value_ja
+        label: Value (JA)
+        type: string
+        description: Japanese version. If empty, the English text is shown.
+    - name: note
+      label: Note
+      type: text
+      description: Short text. Each new line stays a new line, as on the card.
+    - name: note_ja
+      label: Note (JA)
+      type: text
+      description: Japanese version. If empty, the English text is shown.
+    - name: buy_url
+      label: Payment link (optional)
+      type: string
+      description: 'Leave empty: the button becomes ''Inquire'' and opens an email to you with the piece name in the subject'
+    - name: buy_label
+      label: Button text (optional)
+      type: string
+      description: e.g. Buy · €180
+    - name: buy_label_ja
+      label: Button text (optional) (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+  - name: commission_text
+    label: Commissions text
+    type: rich-text
+  - name: commission_text_ja
+    label: Commissions text (JA)
+    type: rich-text
+    description: Japanese version. If empty, the English text is shown.
+- name: shop
+  label: Shop
+  type: file
+  path: content/shop.json
+  format: json
+  fields:
+  - name: closed_title
+    label: Message when the Shop is closed
+    type: string
+    description: e.g. The Shop is closed.
+  - name: closed_title_ja
+    label: Message when the Shop is closed (JA)
+    type: string
+    description: Japanese version. If empty, the English text is shown.
+  - name: closed_text
+    label: Line under the message
+    type: string
+  - name: closed_text_ja
+    label: Line under the message (JA)
+    type: string
+    description: Japanese version. If empty, the English text is shown.
+  - name: next_drop
+    label: Next drop
+    type: string
+    description: Date (and time) of the next drop, as it should be read, e.g. 21 March 2027, 19:00 CET. Leave empty to hide the line.
+  - name: next_drop_ja
+    label: Next drop (JA)
+    type: string
+    description: Japanese version. If empty, the English text is shown.
+  - name: drop_list_form
+    label: Drop list (Kit form address)
+    type: string
+    description: 'The address that receives the e-mails written in the "Join the drop list" field. In Kit: Forms → your form → Embed → HTML, copy the address after action=, e.g. https://app.kit.com/forms/1234567/subscriptions. If empty, the field shows that the list opens soon.' 
+  - name: how
+    label: How the Shop works
+    type: rich-text
+  - name: how_ja
+    label: How the Shop works (JA)
+    type: rich-text
+    description: Japanese version. If empty, the English text is shown.
+- name: legal
+  label: Privacy and Terms of sale
+  type: file
+  path: content/legal.json
+  format: json
+  fields:
+  - name: privacy
+    label: Privacy
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: updated
+      label: Last updated line
+      type: string
+    - name: text
+      label: Text
+      type: rich-text
+    - name: text_ja
+      label: Text (JA)
+      type: rich-text
+      description: Japanese version. If empty, the English text is shown.
+  - name: terms
+    label: Terms of sale
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: updated
+      label: Last updated line
+      type: string
+    - name: text
+      label: Text
+      type: rich-text
+    - name: text_ja
+      label: Text (JA)
+      type: rich-text
+      description: Japanese version. If empty, the English text is shown.
+- name: lessons
+  label: Lessons and guides
+  type: file
+  path: content/lessons.json
+  format: json
+  fields:
+  - name: intro
+    label: Intro under the title
+    type: text
+  - name: intro_ja
+    label: Intro under the title (JA)
+    type: text
+    description: Japanese version. If empty, the English text is shown.
+  - name: items
+    label: Products
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title}'
+    fields:
+    - name: type
+      label: Type
+      type: string
+      description: e.g. Recorded lesson, PDF guide
+    - name: type_ja
+      label: Type (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: title
+      label: Title
+      type: string
+    - name: title_ja
+      label: Title (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: details
+      label: Format and price (card)
+      type: string
+      description: e.g. PDF · 8 pages · €6
+    - name: details_ja
+      label: Format and price (card) (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: summary
+      label: Short text on the card
+      type: text
+    - name: summary_ja
+      label: Short text on the card (JA)
+      type: text
+      description: Japanese version. If empty, the English text is shown.
+    - name: image
+      label: Image
+      type: image
+    - name: image_alt
+      label: Image description (for screen readers)
+      type: string
+    - name: image_alt_ja
+      label: Image description (for screen readers) (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: image_fit
+      label: Image in the detail page
+      type: select
+      options:
+        values:
+        - name: whole
+          label: Whole image, centred (for covers and mockups)
+        - name: fill
+          label: Fill the whole column (for photos)
+    - name: image_background
+      label: Background behind the whole image (optional)
+      type: string
+      description: 'Colour code that matches the photo background, e.g. #e2e2e2'
+    - name: description
+      label: Description (detail page)
+      type: rich-text
+    - name: description_ja
+      label: Description (detail page) (JA)
+      type: rich-text
+      description: Japanese version. If empty, the English text is shown.
+    - name: inside_title
+      label: Heading of the list
+      type: string
+      description: e.g. Inside you'll find
+    - name: inside_title_ja
+      label: Heading of the list (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: inside
+      label: What's inside
+      type: string
+      list: true
+    - name: inside_ja
+      label: What's inside (JA)
+      type: string
+      list: true
+      description: Japanese version. If empty, the English text is shown.
+    - name: format
+      label: Format
+      type: string
+      description: e.g. PDF, 8 pages, in English. Instant download.
+    - name: format_ja
+      label: Format (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: buy_url
+      label: Payhip link
+      type: string
+    - name: buy_label
+      label: Button text
+      type: string
+      description: e.g. Buy · €6
+    - name: buy_label_ja
+      label: Button text (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+- name: writing
+  label: Writing
+  type: file
+  path: content/writing.json
+  format: json
+  fields:
+  - name: intro
+    label: Intro
+    type: rich-text
+  - name: intro_ja
+    label: Intro (JA)
+    type: rich-text
+    description: Japanese version. If empty, the English text is shown.
+  - name: substack_url
+    label: Substack address
+    type: string
+  - name: articles
+    label: Articles
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title}'
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: title_ja
+      label: Title (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: category
+      label: Category
+      type: string
+    - name: category_ja
+      label: Category (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: date
+      label: Date
+      type: string
+      description: e.g. 15 November 2026
+    - name: date_ja
+      label: Date (JA)
+      type: string
+      description: Japanese version. If empty, the English text is shown.
+    - name: summary
+      label: Short text
+      type: text
+    - name: summary_ja
+      label: Short text (JA)
+      type: text
+      description: Japanese version. If empty, the English text is shown.
+    - name: url
+      label: Article link
+      type: string
+    - name: image
+      label: Cover image
+      type: image
+    - name: image_position
+      label: Image crop
+      type: string
+      description: horizontal % then vertical %, e.g. 50% 50%

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<base href="../">
+<script src="i18n.js"></script>
+<title>Shop · Wu Wei Tō</title>
+<meta name="description" content="Martina Wu, chajin and teaware shaper. Tea ceremonies in the tradition of contemporary Cha Dao, handmade teaware, zazen and writing on tea.">
+<!-- Link previews. When the domain is connected, replace SITE_URL (see README). -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wu Wei Tō">
+<meta property="og:title" content="Shop · Wu Wei Tō">
+<meta property="og:description" content="Martina Wu, chajin and teaware shaper. Tea ceremonies in the tradition of contemporary Cha Dao, handmade teaware, zazen and writing on tea.">
+<meta property="og:image" content="SITE_URL/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="SITE_URL/shop/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="SITE_URL/shop/">
+<link rel="alternate" hreflang="en" href="SITE_URL/shop/?lang=en">
+<link rel="alternate" hreflang="ja" href="SITE_URL/shop/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="SITE_URL/shop/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Courier+Prime:wght@400;700&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="page-shop" data-page="shop">
+
+<header class="frame-top">
+  <a class="mark" href="./">Wu Wei Tō</a>
+  <nav aria-label="Main">
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-menu">Menu</button>
+    <ul class="chapters" id="main-menu">
+      <li class="has-sub"><a href="about/">About</a>
+        <ul class="sub"><li><a href="about/training/">Studies and training</a></li></ul>
+      </li>
+      <li><a href="tea-ceremonies/">Tea ceremonies</a></li>
+      <li><a href="archive/">The Archive</a>
+      </li>
+      <li><a href="shop/" aria-current="page">Shop</a>
+      </li>
+      <li class="nav-courses" hidden><a href="courses/">Courses</a></li>
+      <li><a href="writing/">Writing</a></li>
+      <li><a href="contact/">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="page-main" id="main">
+<div class="archive-sheet shop-sheet page-sheet open" id="shop">
+  <section class="shop-status" id="shop-status" aria-live="polite">
+    <div class="shop-bg" aria-hidden="true"></div>
+    <h2 class="shop-state" id="shop-state">The Shop is <em>closed.</em></h2>
+    <p class="shop-closed-text" id="shop-closed-text">Every piece from the last drop has found its home.</p>
+    <p class="shop-next"><span class="shop-next-label">Next drop</span> <span id="shop-next">To be announced soon</span></p>
+    <form class="drop-form" id="drop-form" novalidate>
+      <label class="sr-only" for="drop-email">Email</label>
+      <input type="email" id="drop-email" name="email_address" placeholder="Your email" autocomplete="email" required>
+      <button class="button" type="submit">Join the drop list →</button>
+    </form>
+    <p class="drop-msg" id="drop-msg" role="status" hidden></p>
+    <div class="shop-actions">
+      <button class="button ghost" type="button" id="shop-how-toggle" aria-expanded="false" aria-controls="shop-how">How the Shop works <span class="shop-how-sign" aria-hidden="true">+</span></button>
+    </div>
+  </section>
+  <section class="shop-how" id="shop-how" aria-labelledby="shop-how-title" hidden>
+    <div class="shop-how-inner">
+    <h3 id="shop-how-title">How the Shop <em>works</em></h3>
+    <div class="shop-how-text" id="shop-how-text"><p>New work is released in drops, only at certain moments of the year. Each drop is announced by email, with its date and time, to everyone on the drop list.</p><p>I work in small batches, so pieces tend to find their homes quickly. When a drop opens, it is simply first come, first served.</p><p>Adding a piece to your cart does not reserve it. Until your order is complete, the piece is still available to others, so I suggest not leaving it in your cart for long.</p><p>Pieces are shipped worldwide.</p></div>
+    <p class="shop-how-links"><a class="link" href="archive/#arc-commissions">Ask for commissioned teaware →</a></p>
+    </div>
+  </section>
+</div>
+</main>
+
+<script src="assets/site.js"></script>
+<script src="content.js"></script>
+</body>
+</html>

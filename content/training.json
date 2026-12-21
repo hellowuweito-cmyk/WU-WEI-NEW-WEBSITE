@@ -1,0 +1,98 @@
+{
+  "points": [
+    {
+      "title": "Tea ceremonies",
+      "text": "<p>I study with Master Wu De, founder of Global Tea Hut, and have received his teachings through several courses and trainings, online and in person; this summer I spent almost two weeks training with him in Spain, and I am currently following another course online. I have been serving tea ceremonies for two years.</p>",
+      "title_ja": "茶会",
+      "text_ja": "<p>Global Tea Hutの創設者であるWu De師のもとで学び、オンラインと対面の講座や修練を通して、その教えを受けてきました。この夏はスペインで二週間近く師のもとで修練し、いまも別のオンライン講座を受けています。茶会を開くようになって二年になります。</p>"
+    },
+    {
+      "title": "Teaware",
+      "text": "<p>I have been shaping teaware for more than five years. I studied wheel throwing and the basics of electric-kiln firing at a ceramics school in La Bisbal, and hand building with a Japanese teacher in Barcelona; in Kōyasan and Kyoto I have researched and visited ceramic masters. I work mainly on the wheel, and also by pinching and coiling. My practice is a long research into wabi, mingei and teaware itself: each piece is shaped by the experience of serving and drinking tea.</p>",
+      "title_ja": "茶器",
+      "text_ja": "<p>五年以上、茶器をかたちづくっています。ラ・ビスバルの陶芸学校でろくろと電気窯の焼成の基礎を学び、バルセロナでは日本人の先生のもとで手びねりを学びました。高野山と京都では、研究を重ね、陶芸の師たちを訪ねました。主にろくろで制作し、玉づくりや紐づくりも用います。わたしの制作は、侘び、民藝、そして茶器そのものをめぐる長い探究です。どの器も、お茶を淹れ、飲む経験からかたちになります。</p>"
+    },
+    {
+      "title": "Meditation",
+      "text": "<p>I have practised zazen for almost ten years. I began with Master Ricky Cho Wang of Wabi Sabi Culture. Today I continue my practice following the teachings of Master Wu De, in which meditation is connected to serving and drinking tea.</p>",
+      "title_ja": "瞑想",
+      "text_ja": "<p>坐禅を続けて、もうすぐ十年になります。Wabi Sabi CultureのRicky Cho Wang師のもとで始めました。いまはWu De師の教えに沿って修練を続けています。その教えでは、瞑想はお茶を淹れ、飲むことと結びついています。</p>"
+    },
+    {
+      "title": "Teaching",
+      "text": "<p>I teach lessons and workshops on tea, online and in person, with a tea club and in-depth sessions. I also teach philosophy, in groups and one to one, and ceramics.</p>",
+      "title_ja": "教えること",
+      "text_ja": "<p>お茶についてのレッスンやワークショップを、オンラインと対面で行っています。ティークラブや、より深く学ぶセッションもあります。また、哲学をグループと個人で教え、陶芸も教えています。</p>"
+    },
+    {
+      "title": "Philosophy and research",
+      "text": "<p>Alongside practice, I study the philosophy of Zen and Daoism, and I research tea in depth: its history, its texts and its culture in China and Japan. I share my research on Substack with more than 2,300 readers.</p>",
+      "title_ja": "哲学と研究",
+      "text_ja": "<p>実践とともに、禅と道教の哲学を学び、茶を深く研究しています。中国と日本における茶の歴史、文献、そして文化です。研究はSubstackで2,300人を超える読者と分かちあっています。</p>"
+    },
+    {
+      "title": "Japan",
+      "text": "<p>Over the past ten years I have travelled to Japan many times. I have visited several centres where zazen is practised, taken part in tea ceremonies and spent time in many tea houses. Each journey has been a form of research: into tea, into meditation, into the philosophy and aesthetics of wabi, and into my own practice of ceramics.</p>",
+      "title_ja": "日本",
+      "text_ja": "<p>この十年のあいだに、何度も日本を訪れてきました。坐禅が行われているさまざまな場所を訪ね、茶会に参加し、多くの茶室や茶房に足を運びました。どの旅も、お茶、瞑想、侘びの思想と美意識、そして自分の陶芸をめぐる探究でした。</p>"
+    }
+  ],
+  "photos": [
+    {
+      "image": "img/bio_spain_teaching.jpg",
+      "alt": "Master Wu De teaching, seated by large windows, with students listening",
+      "caption": "Training with Master Wu De, Spain, summer 2026",
+      "caption_ja": "Wu De師のもとでの修練、スペイン、2026年夏",
+      "alt_ja": "窓辺に座って教えるWu De師と、耳を傾ける生徒たち"
+    },
+    {
+      "image": "img/bio_spain_tea.jpg",
+      "alt": "Martina Wu drinking tea from a bowl among other students, seated in a row",
+      "caption": "Training with Master Wu De, Spain, summer 2026",
+      "caption_ja": "Wu De師のもとでの修練、スペイン、2026年夏",
+      "alt_ja": "並んで座る生徒たちのなかで、碗からお茶を飲むMartina Wu"
+    },
+    {
+      "image": "img/bio_spain_kettles.jpg",
+      "alt": "Water poured from a dark kettle into clay teapots on small stoves",
+      "caption": "Training with Master Wu De, Spain, summer 2026",
+      "caption_ja": "Wu De師のもとでの修練、スペイン、2026年夏",
+      "alt_ja": "小さな炉にかけた土の急須へ、黒い湯沸かしから湯を注ぐ"
+    },
+    {
+      "image": "img/bio_serving_group.jpg",
+      "alt": "Martina Wu serving tea from a side-handle teapot to guests seated before her",
+      "caption": "Training side-handle teapot serving",
+      "caption_ja": "横手の急須でお茶を淹れる修練",
+      "alt_ja": "前に座る客へ、横手の急須でお茶を淹れるMartina Wu"
+    },
+    {
+      "image": "img/bio_07_studies_in_japan.jpg",
+      "alt": "Martina Wu in kimono in a tatami tea room, and a host preparing matcha",
+      "caption": "Tea ceremony in Kyoto, December 2024",
+      "caption_ja": "京都での茶の湯、2024年12月",
+      "alt_ja": "畳の茶室で着物姿のMartina Wuと、抹茶を点てる亭主"
+    },
+    {
+      "image": "img/bio_daily_practice.jpg",
+      "alt": "Martina Wu at the tea table by a window, steam rising from the bowl",
+      "caption": "Daily practice of listening to tea",
+      "caption_ja": "茶に耳を澄ます、日々の稽古",
+      "alt_ja": "窓辺の茶卓に向かうMartina Wu、碗から湯気が立つ"
+    },
+    {
+      "image": "img/bio_zazen_window.jpg",
+      "alt": "Martina Wu in zazen on tatami beside a row of shoji windows, a monk seated behind her",
+      "alt_ja": "障子窓のそばの畳で坐禅をするMartina Wu、後ろに座る僧",
+      "caption": "Practicing zazen in Japan",
+      "caption_ja": "日本での坐禅"
+    },
+    {
+      "image": "img/bio_zazen_posture.jpg",
+      "alt": "Martina Wu in zazen on a temple veranda while a woman beside her gently adjusts her posture",
+      "alt_ja": "寺の縁側で坐禅をするMartina Wuと、姿勢をそっと正す女性",
+      "caption": "Practicing zazen in Japan",
+      "caption_ja": "日本での坐禅"
+    }
+  ]
+}

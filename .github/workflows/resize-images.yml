@@ -1,0 +1,32 @@
+# Every time a photo is added or changed in img/ (for example from Pages CMS),
+# this resizes it to at most 1600 px on its longest side and compresses it,
+# then saves the lighter version back to the site.
+name: Resize photos
+
+on:
+  push:
+    paths:
+      - "img/**"
+
+permissions:
+  contents: write
+
+jobs:
+  resize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install Pillow
+      - run: python scripts/resize_images.py img
+      - name: Save the resized photos
+        run: |
+          if [ -n "$(git status --porcelain img)" ]; then
+            git config user.name "photo-resizer"
+            git config user.email "actions@users.noreply.github.com"
+            git add img
+            git commit -m "Resize photos"
+            git pull --rebase --autostash && git push
+          fi

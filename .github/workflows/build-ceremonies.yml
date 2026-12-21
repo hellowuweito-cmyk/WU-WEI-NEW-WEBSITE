@@ -1,0 +1,32 @@
+# Every time Tea ceremonies change in Pages CMS (content/ceremonies.json),
+# this writes one page per ceremony (tea-ceremonies/leaves-in-a-bowl/ …) and saves them to the site.
+name: Build ceremony pages
+
+on:
+  push:
+    paths:
+      - "content/ceremonies.json"
+      - "tea-ceremonies/_ceremony.html"
+      - "scripts/build_ceremonies.py"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/build_ceremonies.py
+      - name: Save the ceremony pages
+        run: |
+          if [ -n "$(git status --porcelain tea-ceremonies)" ]; then
+            git config user.name "ceremony-pages"
+            git config user.email "actions@users.noreply.github.com"
+            git add tea-ceremonies
+            git commit -m "Update ceremony pages"
+            git pull --rebase --autostash && git push
+          fi

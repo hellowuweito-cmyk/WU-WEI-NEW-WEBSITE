@@ -1,0 +1,32 @@
+# Every time The Archive changes in Pages CMS (content/archive.json),
+# this writes one page per piece (archive/001/, archive/002/ …) and saves them to the site.
+name: Build piece pages
+
+on:
+  push:
+    paths:
+      - "content/archive.json"
+      - "archive/_piece.html"
+      - "scripts/build_pieces.py"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/build_pieces.py
+      - name: Save the piece pages
+        run: |
+          if [ -n "$(git status --porcelain archive)" ]; then
+            git config user.name "piece-pages"
+            git config user.email "actions@users.noreply.github.com"
+            git add archive
+            git commit -m "Update piece pages"
+            git pull --rebase --autostash && git push
+          fi

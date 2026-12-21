@@ -1,0 +1,166 @@
+{
+  "intro": "<p>A record of completed works from the hands of Martina Wu.</p><p>More gallery than shop, The Archive holds these pieces as a body of work. A few are available to acquire and are marked as such; they can be requested only through direct contact, so that each finds its home through a conversation, in the spirit of Through Tea, Making Friends.</p><p>To ask about a piece, click Inquire and write to me.</p>",
+  "note": "every piece exists only once",
+  "pieces": [
+    {
+      "number": "001",
+      "status": "Available",
+      "title": "Piece title",
+      "featured": false,
+      "images": [],
+      "fields": [
+        {
+          "label": "Clay",
+          "value": "—",
+          "label_ja": "土"
+        },
+        {
+          "label": "Glaze",
+          "value": "—",
+          "label_ja": "釉薬"
+        }
+      ],
+      "note": "A short note\nabout this piece.",
+      "buy_url": "",
+      "buy_label": "",
+      "size": "Size",
+      "price": "Price",
+      "title_ja": "作品名",
+      "note_ja": "この作品についての\n短い覚え書き。"
+    },
+    {
+      "number": "002",
+      "status": "Available",
+      "title": "Piece title",
+      "featured": false,
+      "images": [],
+      "fields": [
+        {
+          "label": "Clay",
+          "value": "—",
+          "label_ja": "土"
+        },
+        {
+          "label": "Glaze",
+          "value": "—",
+          "label_ja": "釉薬"
+        }
+      ],
+      "note": "A short note\nabout this piece.",
+      "buy_url": "",
+      "buy_label": "",
+      "size": "Size",
+      "price": "Price",
+      "title_ja": "作品名",
+      "note_ja": "この作品についての\n短い覚え書き。"
+    },
+    {
+      "number": "003",
+      "status": "Available",
+      "title": "Piece title",
+      "featured": false,
+      "images": [],
+      "fields": [
+        {
+          "label": "Clay",
+          "value": "—",
+          "label_ja": "土"
+        },
+        {
+          "label": "Glaze",
+          "value": "—",
+          "label_ja": "釉薬"
+        }
+      ],
+      "note": "A short note\nabout this piece.",
+      "buy_url": "",
+      "buy_label": "",
+      "size": "Size",
+      "price": "Price",
+      "title_ja": "作品名",
+      "note_ja": "この作品についての\n短い覚え書き。"
+    },
+    {
+      "number": "004",
+      "status": "Available",
+      "title": "Piece title",
+      "featured": false,
+      "images": [],
+      "fields": [
+        {
+          "label": "Clay",
+          "value": "—",
+          "label_ja": "土"
+        },
+        {
+          "label": "Glaze",
+          "value": "—",
+          "label_ja": "釉薬"
+        }
+      ],
+      "note": "A short note\nabout this piece.",
+      "buy_url": "",
+      "buy_label": "",
+      "size": "Size",
+      "price": "Price",
+      "title_ja": "作品名",
+      "note_ja": "この作品についての\n短い覚え書き。"
+    },
+    {
+      "number": "005",
+      "status": "Available",
+      "title": "Piece title",
+      "featured": false,
+      "images": [],
+      "fields": [
+        {
+          "label": "Clay",
+          "value": "—",
+          "label_ja": "土"
+        },
+        {
+          "label": "Glaze",
+          "value": "—",
+          "label_ja": "釉薬"
+        }
+      ],
+      "note": "A short note\nabout this piece.",
+      "buy_url": "",
+      "buy_label": "",
+      "size": "Size",
+      "price": "Price",
+      "title_ja": "作品名",
+      "note_ja": "この作品についての\n短い覚え書き。"
+    },
+    {
+      "number": "006",
+      "status": "Available",
+      "title": "Piece title",
+      "featured": false,
+      "images": [],
+      "fields": [
+        {
+          "label": "Clay",
+          "value": "—",
+          "label_ja": "土"
+        },
+        {
+          "label": "Glaze",
+          "value": "—",
+          "label_ja": "釉薬"
+        }
+      ],
+      "note": "A short note\nabout this piece.",
+      "buy_url": "",
+      "buy_label": "",
+      "size": "Size",
+      "price": "Price",
+      "title_ja": "作品名",
+      "note_ja": "この作品についての\n短い覚え書き。"
+    }
+  ],
+  "commission_text": "<p>One piece or a whole set of teaware, shaped for you. Every commission begins with a conversation. You can choose among the clays available at the moment and the glaze, and I will need to know whether the pieces will serve in ceremony, and which tea they will hold.</p><p>Each piece is custom, so the price is shared once we have defined it together. I ship worldwide.</p>",
+  "intro_ja": "<p>Martina Wuの手による、完成した作品の記録です。</p><p>The Archiveは、店というよりもギャラリーです。ここにある作品は、ひとまとまりの仕事としてご覧いただくためのものです。お求めいただける作品はわずかで、その旨を記しています。お求めは直接のご連絡のみで承ります。一つひとつの作品が、対話を通して行き先を見つけられるように。「茶を通して、友となる」の精神のもとで。</p><p>作品については「お問い合わせ」からご連絡ください。</p>",
+  "commission_text_ja": "<p>一点でも、ひと揃いの茶器でも、あなたのためにかたちづくります。どのオーダーも、対話から始まります。そのときにある土と釉薬からお選びいただけます。茶会で使うものかどうか、どのお茶を淹れるのかも、お聞かせください。</p><p>すべて一点ものですので、価格は内容をご一緒に決めたうえでお伝えします。世界中へ発送いたします。</p>",
+  "note_ja": "どの作品も、ただひとつ"
+}

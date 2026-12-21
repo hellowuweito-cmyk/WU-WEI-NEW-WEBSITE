@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<base href="../../">
+<script src="i18n.js"></script>
+<title>{{TITLE}}</title>
+<meta name="description" content="Martina Wu, chajin and teaware shaper. Tea ceremonies in the tradition of contemporary Cha Dao, handmade teaware, zazen and writing on tea.">
+<!-- Link previews. When the domain is connected, replace SITE_URL (see README). -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wu Wei Tō">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="Martina Wu, chajin and teaware shaper. Tea ceremonies in the tradition of contemporary Cha Dao, handmade teaware, zazen and writing on tea.">
+<meta property="og:image" content="SITE_URL/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="SITE_URL/archive/{{SLUG}}/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="SITE_URL/archive/{{SLUG}}/">
+<link rel="alternate" hreflang="en" href="SITE_URL/archive/{{SLUG}}/?lang=en">
+<link rel="alternate" hreflang="ja" href="SITE_URL/archive/{{SLUG}}/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="SITE_URL/archive/{{SLUG}}/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Courier+Prime:wght@400;700&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="piece-page" data-page="piece" data-piece="{{SLUG}}">
+
+<header class="frame-top">
+  <a class="mark" href="./">Wu Wei Tō</a>
+  <nav aria-label="Main">
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-menu">Menu</button>
+    <ul class="chapters" id="main-menu">
+      <li class="has-sub"><a href="about/">About</a>
+        <ul class="sub"><li><a href="about/training/">Studies and training</a></li></ul>
+      </li>
+      <li><a href="tea-ceremonies/">Tea ceremonies</a></li>
+      <li><a href="archive/">The Archive</a>
+      </li>
+      <li><a href="shop/">Shop</a>
+      </li>
+      <li class="nav-courses" hidden><a href="courses/">Courses</a></li>
+      <li><a href="writing/">Writing</a></li>
+      <li><a href="contact/">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="page-main" id="main">
+<div class="piece-sheet page-sheet open" id="piece">
+  <article class="inv">
+    <header class="inv-top"><span>Wu Wei Tō</span><span id="inv-no">Piece</span><button type="button" class="inv-copy" id="inv-copy">Copy link</button><a class="inv-back" href="archive/#arc-pieces">← The Archive</a></header>
+    <hr class="inv-rule">
+    <div class="inv-grid">
+      <div class="inv-left">
+        <dl class="inv-fields" id="inv-fields"></dl>
+        <div class="inv-note" id="inv-note-wrap"><span class="inv-label">Note</span><p id="inv-note"></p></div>
+        <a class="button inv-buy" id="inv-buy" href="#">Inquire</a>
+        <p class="inv-sold-note" id="inv-sold-note" hidden>* This piece has found its home. A similar one can be shaped for you on commission.</p>
+      </div>
+      <div class="inv-photos">
+        <figure class="taped inv-main"><img id="inv-main" alt=""><button type="button" class="inv-arrow prev" id="inv-prev" aria-label="Previous photo">←</button><button type="button" class="inv-arrow next" id="inv-next" aria-label="Next photo">→</button><span class="inv-count" id="inv-count" aria-hidden="true"></span></figure>
+        <div class="inv-more" id="inv-more"></div>
+      </div>
+    </div>
+    <hr class="inv-rule inv-rule-bottom">
+    <p class="inv-title" aria-hidden="true">The Archive</p>
+  </article>
+</div>
+</main>
+
+<script src="assets/site.js"></script>
+<script src="content.js"></script>
+</body>
+</html>
