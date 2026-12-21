@@ -44,6 +44,11 @@
       "category_ja": "茶入",
       "size": "H 24 cm x D 12 cm",
       "price": "Price",
+      "images": [
+        {
+          "image": "img/Barattolo ceramico rustico su fondo nero.png"
+        }
+      ],
       "fields": [
         {
           "label": "Clay",
