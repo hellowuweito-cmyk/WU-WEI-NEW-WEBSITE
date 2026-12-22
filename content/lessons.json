@@ -54,15 +54,22 @@
       "summary": "A simple, schematic guide to a humble tea of tin miners that became one of the most sought-after aged teas.",
       "image": "img/Guida essenziale al tè Liu Bao2.jpg",
       "image_fit": "whole",
-      "description": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
+      "description": "A simple, schematic guide to a humble tea of tin miners that became one of the most sought-after aged teas. From the mountains of Guangxi to the warehouses of Malaysia, it gathers the essentials in eleven illustrated pages you can read and reread at your own pace.",
       "inside_title": "Inside the guide",
       "inside_title_ja": "ガイドの内容",
       "inside": [
-        "Lorem ipsum dolor sit amet",
-        "Consectetur adipiscing elit",
-        "Sed do eiusmod tempor"
+        "The map of black tea: where Liu Bao sits among the dark teas, explained in one clear diagram",
+        "Guangxi and the mountains of Liu Bao, where the tea was born",
+        "From leaf to basket: how Liu Bao is picked, piled, steamed, dried over pinewood and packed",
+        "Four eras of processing, from \"Grandma tea\" to today's green Liu Bao",
+        "A history in dates, from the river trade to Hong Kong and Malaysia",
+        "Time: how Liu Bao ages, and what Golden Flowers are",
+        "The Malaysian chapter: the tea of tin miners, and why the great vintages are there",
+        "Liu Bao or shou? How to tell them apart",
+        "Liu Bao at home: how to choose, brew and keep it",
+        "A glossary of the key terms"
       ],
-      "format": "Lorem ipsum dolor sit amet.",
+      "format": "PDF guide",
       "buy_label": "Buy",
       "buy_label_ja": "購入"
     }
