@@ -118,10 +118,17 @@
     {
       "number": "005",
       "status": "Available",
-      "title": "Piece title",
-      "title_ja": "作品名",
+      "title": "Stoneware Vessel",
+      "title_ja": "炻器の器",
+      "category": "Vessel",
+      "category_ja": "器",
       "size": "Size",
-      "price": "Price",
+      "price": "300 euro",
+      "images": [
+        {
+          "image": "img/Screenshot 2026-12-22 at 15.11.41.png"
+        }
+      ],
       "fields": [
         {
           "label": "Clay",
