@@ -29,6 +29,9 @@
 
   var renderers = {
     about: function (d) {
+      // The Studies and training page shows the About portrait on the left, unless it has its own photo (Studies and training → Main photo)
+      var bh0 = $('#bio-hero-img');
+      if (bh0 && d.portrait && !bh0.getAttribute('data-own')) { bh0.src = d.portrait; bh0.alt = d.portrait_alt || ''; }
       var box = $('#about .text');
       if (!box) return;
       var link = $('.bio-open', box);
@@ -39,10 +42,11 @@
       if (d.portrait) {
         // The About page can show a different portrait in Japanese (portrait_ja)
         var ap = $('#about-photo'); if (ap) { ap.src = L(d, 'portrait') || d.portrait; ap.alt = L(d, 'portrait_alt') || ''; ap.style.objectPosition = (document.documentElement.lang === 'ja' && d.portrait_ja && d.portrait_position_ja) ? d.portrait_position_ja : ''; }
-        var bh = $('#bio-hero-img'); if (bh) { bh.src = d.portrait; bh.alt = d.portrait_alt || ''; }
       }
     },
     training: function (d) {
+      var bh = $('#bio-hero-img');
+      if (bh && d.hero) { bh.src = d.hero; bh.setAttribute('data-own', '1'); if (L(d, 'hero_alt')) bh.alt = L(d, 'hero_alt'); }
       var pts = $('#bio .bio-points');
       if (pts && d.points) pts.innerHTML = d.points.map(function (p) {
         return '<div><h3>' + esc(L(p, 'title')) + '</h3>' + (L(p, 'text') || '') + '</div>';

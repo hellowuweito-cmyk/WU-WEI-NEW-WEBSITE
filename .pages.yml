@@ -76,6 +76,17 @@ content:
   path: content/training.json
   format: json
   fields:
+  - name: hero
+    label: Main photo (left side of the page)
+    type: image
+    description: 'If empty, the page shows the same portrait as About.'
+  - name: hero_alt
+    label: Main photo description (for screen readers)
+    type: string
+  - name: hero_alt_ja
+    label: Main photo description (for screen readers) (JA)
+    type: string
+    description: Japanese version. If empty, the English text is shown.
   - name: points
     label: Points
     type: object
